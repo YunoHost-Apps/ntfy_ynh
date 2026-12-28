@@ -5,7 +5,7 @@ name = "ntfy"
 description.en = "Send notifications to a smartphone or computer via scripts"
 description.fr = "Service pour envoyer des notifications vers un smartphone ou ordinateur via des scripts"
 
-version = "2.39.0~ynh1"
+version = "2.40.0~ynh1"
 
 maintainers = ["Alexander Wühr"]
 
@@ -45,14 +45,14 @@ ram.runtime = "50M"
 	[resources.sources]
 
 	[resources.sources.main]
-	amd64.url = "https://github.com/binwiederhier/ntfy/releases/download/v2.39.0/ntfy_2.39.0_linux_amd64.tar.gz"
-	amd64.sha256 = "42fa440d6a6fa141eb1a7e4ae410be9d47e42589401b861f68cfbb5d93b9c7bb"
+	amd64.url = "https://github.com/binwiederhier/ntfy/releases/download/v2.40.0/ntfy_2.40.0_linux_amd64.tar.gz"
+	amd64.sha256 = "bd35242484a6603988a1cde2a456275b7d28dabdf1ae2d87ef95e9bdc9555879"
 
-	arm64.url = "https://github.com/binwiederhier/ntfy/releases/download/v2.39.0/ntfy_2.39.0_linux_arm64.tar.gz"
-	arm64.sha256 = "bbc4d6db1d16c6eef630fb217698c867c5bbe7260c0036e090cb1e62c7da1bbf"
+	arm64.url = "https://github.com/binwiederhier/ntfy/releases/download/v2.40.0/ntfy_2.40.0_linux_arm64.tar.gz"
+	arm64.sha256 = "0285621249b7e2539a7d0df96c34c73cc324dd7bbba2bb188883077832e37df8"
 
-	armhf.url = "https://github.com/binwiederhier/ntfy/releases/download/v2.39.0/ntfy_2.39.0_linux_armv7.tar.gz"
-	armhf.sha256 = "99b492ae48ce0f66e41b173e2557bbaa382a7bd50d7fd37480cd694d85729f1a"
+	armhf.url = "https://github.com/binwiederhier/ntfy/releases/download/v2.40.0/ntfy_2.40.0_linux_armv7.tar.gz"
+	armhf.sha256 = "2a5de90c1072b53191273558025a5a7f5b4965f474a6be3aeb7f1738cd78faac"
 
 	autoupdate.strategy = "latest_github_release"
 	autoupdate.asset.amd64 = '.*_linux_amd64\.tar\.gz'
